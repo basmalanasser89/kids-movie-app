@@ -1,5 +1,4 @@
 # kids-movie-app
-![safe kids](https://pin.it/7vcmUhbOr)
 An **Android application** designed for kids to safely browse and watch family-friendly movies.  
 Built with **Android Studio** using **Kotlin** and **XML layouts**.
 ## ✨ Features
